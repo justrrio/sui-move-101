@@ -1,4 +1,4 @@
-module kampus::data_mahasiswa_lengkap {
+module kampus::old_data_mahasiswa_lengkap {
     use std::string::String;
     
     // Struct lengkap mahasiswa

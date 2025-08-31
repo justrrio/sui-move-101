@@ -2,7 +2,7 @@
 
 [move]
 version = 3
-manifest_digest = "F7ADA8AE14A3A4969A623312C4F0570ED6B85FF5F247CE80E3619BD32FCF70AF"
+manifest_digest = "BC51907198E864A117E3D04AA8729A29FBF3CE7050A33368C92DA85DA58FE1C0"
 deps_digest = "F8BBB0CCB2491CA29A3DF03D6F92277A4F3574266507ACD77214D37ECA3F3082"
 dependencies = [
   { id = "Sui", name = "Sui" },
@@ -29,6 +29,6 @@ flavor = "sui"
 
 [env.testnet]
 chain-id = "4c78adac"
-original-published-id = "0xf1851ab0f89ea4695cf6d93770687fcdbaabd579910028a908e6376eb46a0b4c"
-latest-published-id = "0xf1851ab0f89ea4695cf6d93770687fcdbaabd579910028a908e6376eb46a0b4c"
+original-published-id = "0x24f4aa88265ae054a9f407d8d984baa6bc43b859b574138a5df9cfdc9f998e9d"
+latest-published-id = "0x24f4aa88265ae054a9f407d8d984baa6bc43b859b574138a5df9cfdc9f998e9d"
 published-version = "1"

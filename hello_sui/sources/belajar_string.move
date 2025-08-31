@@ -1,5 +1,5 @@
 module kampus::belajar_string {
-    use std::string::{String};
+    use std::string::{Self, String};
     
     // Struct untuk menyimpan nama mahasiswa
     public struct Mahasiswa has key {
